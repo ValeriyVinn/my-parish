@@ -1657,5 +1657,370 @@
         "name": "Молебень з акафістом"
       }
     ]
+  },
+
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 4
+    },
+
+    "headline": [
+      {
+        "type": "link",
+        "value": "Вмц. Варвари",
+        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+      }
+    ],
+
+    "services": [
+      {
+        "time": "09:00",
+        "name": "Молебень з акафістом"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 5
+    },
+
+    "headline": [
+      {
+        "type": "link",
+        "value": "Прп. Сави Освяченого",
+        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+      }
+    ],
+
+    "services": [
+      {
+        "time": "09:00",
+        "name": "Молебень з акафістом"
+      },  
+          {
+        "time": "17:00",
+        "name": "Вечірня"
+      }
+    ]
+  },
+
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 6
+    },
+
+    "headline": [
+      {
+        "type": "text",
+        "value": "Неділя 27-ма після "
+      },
+      {
+        "type": "link",
+        "value": "П'ятдесятниці",
+        "slug": "holidays/pentecost"
+      },
+      {
+        "type": "text",
+        "value": ". "
+      },
+      {
+        "type": "link",
+        "value": " Святителя Миколая, арх. Мир Лікійських, чудотворця",
+        "slug": "holidays/synaxis-of-archangel-michael"
+      }
+    ],
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 12
+    },
+
+    "headline": [
+      {
+        "type": "link",
+        "value": "Свт. Спиридона, єв. Тримифунтського, чудотворця",
+        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+      }
+    ],
+
+    "services": [
+      {
+        "time": "09:00",
+        "name": "Молебень з акафістом"
+      },  
+          {
+        "time": "17:00",
+        "name": "Вечірня"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 13
+    },
+
+        "headline": [
+      {
+        "type": "text",
+        "value": "Неділя 28-тя після "
+      },
+      {
+        "type": "link",
+        "value": "П'ятдесятниці,",
+        "slug": "holidays/pentecost"
+      }, {
+        "type": "text",
+        "value": " святих праотців"
+      }],
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 19
+    },
+
+    "headline": [
+
+    ],
+    "services": [
+      {
+        "time": "17:00",
+        "name": "Вечірня"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 20
+    },
+
+        "headline": [
+      {
+        "type": "text",
+        "value": "Неділя 29-та після "
+      },
+      {
+        "type": "link",
+        "value": "П'ятдесятниці,",
+        "slug": "holidays/pentecost"
+      }, 
+      
+      {
+        "type": "text",
+        "value": " перед"
+      }, 
+      {
+        "type": "link",
+        "value": " Різдвом Христовим,",
+        "slug": "holidays/pentecost"
+      }, 
+      {
+        "type": "text",
+        "value": " святих отців"
+      }],
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 24
+    },
+
+        "headline": [
+      {
+        "type": "text",
+        "value": "Навечір'я "
+      },
+      {
+        "type": "link",
+        "value": "Різдва Христового",
+        "slug": "holidays/pentecost"
+      }, 
+      
+      {
+        "type": "text",
+        "value": " (Різдвяний Святвечір)"
+      }],
+
+
+    "services": [
+
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      },
+      {
+        "time": "17:00",
+        "name": "Всенічне бдіння"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 25
+    },
+
+        "headline": [
+
+      {
+        "type": "link",
+        "value": "РІЗДВО ГОСПОДА БОГА І СПАСА НАШОГО ІСУСА ХРИСТА",
+        "slug": "holidays/pentecost"
+      }],
+
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      },
+      {
+        "time": "17:00",
+        "name": "Вечірня"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 26
+    },
+
+ 
+    "headline": [
+      {
+        "type": "text",
+        "value": "Післясвято "
+      },
+      {
+        "type": "link",
+        "value": "Різдва Христового",
+        "slug": "holidays/pentecost"
+      },
+        {
+        "type": "text",
+        "value": ".  "
+      },
+      {
+        "type": "link",
+        "value": " Собор Пресвятої Богородиці",
+        "slug": "holidays/synaxis-of-archangel-michael"
+      }],
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      },
+      {
+        "time": "17:00",
+        "name": "Вечірня"
+      }
+    ]
+  },
+  {
+    "date": {
+      "year": 2026,
+      "month": 12,
+      "day": 27
+    },
+
+    
+    "headline": [
+      {
+        "type": "text",
+        "value": "Неділя 30-та після "
+      },
+      {
+        "type": "link",
+        "value": "П'ятдесятниці",
+        "slug": "holidays/pentecost"
+      },
+      {
+        "type": "text",
+        "value": " після"
+      },
+      {
+        "type": "link",
+        "value": " Різдва Христового.",
+        "slug": "holidays/synaxis-of-archangel-michael"
+      },
+      {
+        "type": "link",
+        "value": " Ап. першомученика і архідиякона Стефана.",
+        "slug": "holidays/synaxis-of-archangel-michael"
+      }],
+
+    "services": [
+      {
+        "time": "08:00",
+        "name": "Сповідь"
+      },
+      {
+        "time": "09:00",
+        "name": "Божественна Літургія"
+      }
+    ]
   }
+
+
+  
+ 
 ]
