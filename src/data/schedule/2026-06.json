@@ -1459,8 +1459,6 @@
     },
 
     "headline": [
-
-     
       {
         "type": "text",
         "value": "Початок Різдвяного посту. "
@@ -1670,7 +1668,7 @@
       {
         "type": "link",
         "value": "Вмц. Варвари",
-        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+        "slug": "lives/great-martyr-barbara"
       }
     ],
 
@@ -1692,7 +1690,7 @@
       {
         "type": "link",
         "value": "Прп. Сави Освяченого",
-        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+        "slug": "lives/venerable-sabba-the-sanctified"
       }
     ],
 
@@ -1700,8 +1698,8 @@
       {
         "time": "09:00",
         "name": "Молебень з акафістом"
-      },  
-          {
+      },
+      {
         "time": "17:00",
         "name": "Вечірня"
       }
@@ -1732,7 +1730,7 @@
       {
         "type": "link",
         "value": " Святителя Миколая, арх. Мир Лікійських, чудотворця",
-        "slug": "holidays/synaxis-of-archangel-michael"
+        "slug": "lives/nicholas-of-myra"
       }
     ],
 
@@ -1758,7 +1756,7 @@
       {
         "type": "link",
         "value": "Свт. Спиридона, єв. Тримифунтського, чудотворця",
-        "slug": "lives/unmercenary-healers-cosmas-and-damian"
+        "slug": "lives/saint-spyridon-of-trimythous"
       }
     ],
 
@@ -1766,8 +1764,8 @@
       {
         "time": "09:00",
         "name": "Молебень з акафістом"
-      },  
-          {
+      },
+      {
         "time": "17:00",
         "name": "Вечірня"
       }
@@ -1780,7 +1778,7 @@
       "day": 13
     },
 
-        "headline": [
+    "headline": [
       {
         "type": "text",
         "value": "Неділя 28-тя після "
@@ -1789,10 +1787,12 @@
         "type": "link",
         "value": "П'ятдесятниці,",
         "slug": "holidays/pentecost"
-      }, {
+      },
+      {
         "type": "text",
         "value": " святих праотців"
-      }],
+      }
+    ],
 
     "services": [
       {
@@ -1812,9 +1812,7 @@
       "day": 19
     },
 
-    "headline": [
-
-    ],
+    "headline": [],
     "services": [
       {
         "time": "17:00",
@@ -1829,7 +1827,7 @@
       "day": 20
     },
 
-        "headline": [
+    "headline": [
       {
         "type": "text",
         "value": "Неділя 29-та після "
@@ -1838,21 +1836,22 @@
         "type": "link",
         "value": "П'ятдесятниці,",
         "slug": "holidays/pentecost"
-      }, 
-      
+      },
+
       {
         "type": "text",
         "value": " перед"
-      }, 
+      },
       {
         "type": "link",
         "value": " Різдвом Христовим,",
-        "slug": "holidays/pentecost"
-      }, 
+        "slug": "holidays/nativity"
+      },
       {
         "type": "text",
         "value": " святих отців"
-      }],
+      }
+    ],
 
     "services": [
       {
@@ -1872,7 +1871,7 @@
       "day": 24
     },
 
-        "headline": [
+    "headline": [
       {
         "type": "text",
         "value": "Навечір'я "
@@ -1880,17 +1879,16 @@
       {
         "type": "link",
         "value": "Різдва Христового",
-        "slug": "holidays/pentecost"
-      }, 
-      
+        "slug": "holidays/nativity"
+      },
+
       {
         "type": "text",
         "value": " (Різдвяний Святвечір)"
-      }],
-
+      }
+    ],
 
     "services": [
-
       {
         "time": "09:00",
         "name": "Божественна Літургія"
@@ -1908,14 +1906,13 @@
       "day": 25
     },
 
-        "headline": [
-
+    "headline": [
       {
         "type": "link",
         "value": "РІЗДВО ГОСПОДА БОГА І СПАСА НАШОГО ІСУСА ХРИСТА",
-        "slug": "holidays/pentecost"
-      }],
-
+        "slug": "holidays/nativity"
+      }
+    ],
 
     "services": [
       {
@@ -1939,7 +1936,6 @@
       "day": 26
     },
 
- 
     "headline": [
       {
         "type": "text",
@@ -1948,17 +1944,18 @@
       {
         "type": "link",
         "value": "Різдва Христового",
-        "slug": "holidays/pentecost"
+        "slug": "holidays/nativity"
       },
-        {
+      {
         "type": "text",
         "value": ".  "
       },
       {
         "type": "link",
         "value": " Собор Пресвятої Богородиці",
-        "slug": "holidays/synaxis-of-archangel-michael"
-      }],
+        "slug": "holidays/synaxis-of-the-theotokos"
+      }
+    ],
 
     "services": [
       {
@@ -1982,7 +1979,6 @@
       "day": 27
     },
 
-    
     "headline": [
       {
         "type": "text",
@@ -1999,14 +1995,19 @@
       },
       {
         "type": "link",
-        "value": " Різдва Христового.",
-        "slug": "holidays/synaxis-of-archangel-michael"
+        "value": " Різдва Христового",
+        "slug": "holidays/nativity"
+      },
+      {
+        "type": "text",
+        "value": ". "
       },
       {
         "type": "link",
         "value": " Ап. першомученика і архідиякона Стефана.",
-        "slug": "holidays/synaxis-of-archangel-michael"
-      }],
+        "slug": "lives/protomartyr-archdeacon-stephen"
+      }
+    ],
 
     "services": [
       {
@@ -2019,8 +2020,4 @@
       }
     ]
   }
-
-
-  
- 
 ]

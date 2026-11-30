@@ -37,6 +37,10 @@ const holidaysMenu = [
     title: "Собор Архистратига Михаїла",
     href: "/events/holidays/synaxis-of-archangel-michael",
   },
+    {
+    title: "Собор Пресвятої Богородиці",
+    href: "/events/holidays/synaxis-of-the-theotokos",
+  },
 ];
 
 export default function HolidaysLayout({

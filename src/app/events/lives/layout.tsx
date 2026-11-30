@@ -133,6 +133,25 @@ const sacramentsMenu = [
     href: "/events/lives/great-martyr-catherine",
   },
 
+
+
+    {
+    title: "Великомучениця Варвара",
+    href: "/events/lives/great-martyr-barbara",
+  },
+
+   {
+    title: "Преподобний Сава Освячений",
+    href: "/events/lives/venerable-sabba-the-sanctified",
+  },
+  {
+    title: "Святий Спиридон Тримифунтський",
+    href: "/events/lives/saint-spyridon-of-trimythous",
+  },
+  {
+    title: "Апостол першомученик Стефан",
+    href: "/events/lives/protomartyr-archdeacon-stephen",
+  },
 ];
 
 export default function SacramentsLayout({
