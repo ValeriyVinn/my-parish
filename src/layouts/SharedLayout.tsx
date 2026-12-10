@@ -46,7 +46,7 @@ export default function SharedLayout({
   }, []);
 
   const handleMainClick = (itemTitle: string, href?: string) => {
-    setOpenSub(itemTitle);
+    setOpenSub((prev) => (prev === itemTitle ? null : itemTitle));
     setSubmenuHidden(false);
 
     if (href) {
