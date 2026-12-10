@@ -74,7 +74,7 @@
   display: inline-block;
   font-size: 0.8rem;
   opacity: 0.8;
-  transition: transform 0.25s ease;
+  transition: transform 0.32s ease;
 }
 
 .linkButton[aria-expanded="true"] .caret {

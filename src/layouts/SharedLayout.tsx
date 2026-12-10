@@ -21,6 +21,9 @@ export default function SharedLayout({
   const pathname = usePathname();
   const router = useRouter();
 
+  // те, що користувач справді бачить на екрані
+  const visibleSub = submenuHidden ? null : openSub;
+
   useEffect(() => {
     if (pathname === "/") {
       setTimeout(() => setOpenSub("Контакти"), 0);
@@ -46,7 +49,7 @@ export default function SharedLayout({
   }, []);
 
   const handleMainClick = (itemTitle: string, href?: string) => {
-    setOpenSub((prev) => (prev === itemTitle ? null : itemTitle));
+    setOpenSub(visibleSub === itemTitle ? null : itemTitle);
     setSubmenuHidden(false);
 
     if (href) {
@@ -86,7 +89,7 @@ export default function SharedLayout({
                   <button
                     className={css.linkButton}
                     onClick={() => handleMainClick(m.title, m.href)}
-                    aria-expanded={openSub === m.title}
+                    aria-expanded={visibleSub === m.title}
                   >
                     {m.title} <span className={css.caret}>▼</span>
                   </button>
@@ -97,7 +100,7 @@ export default function SharedLayout({
                     <button
                       className={css.linkButton}
                       onClick={() => handleMainClick(m.title, m.href)}
-                      aria-expanded={openSub === m.title}
+                      aria-expanded={visibleSub === m.title}
                     >
                       {m.title} <span className={css.caret}>▼</span>
                     </button>
