@@ -71,8 +71,20 @@
 }
 
 .caret {
+  display: inline-block;
   font-size: 0.8rem;
   opacity: 0.8;
+  transition: transform 0.25s ease;
+}
+
+.linkButton[aria-expanded="true"] .caret {
+  transform: rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caret {
+    transition: none;
+  }
 }
 
 
